@@ -24,7 +24,7 @@ If you want to make your own version of this for yourself, go ahead! I only ask 
 
 # Image
 
-[A photo of the business card that plays pong](https://raw.githubusercontent.com/seanboyce/linear-pong-card/main/pongcard.jpg)
+![A photo of the business card that plays pong](https://raw.githubusercontent.com/seanboyce/linear-pong-card/main/pongcard.jpg)
 
 # Why?
 
