@@ -12,7 +12,7 @@ The game was written in AVR assembly in a normal text editor, then I ran simulat
 
 It contains a bit-banged TM1640 driver which may be useful to someone out there.
 
-The power supply is a bit weird. It's a little out of spec (very slightly past the recommended voltage for the Attiy10), the inline diode drops the voltage to something reasonable. It will work with only a single CR2032 cell, but it's less bright, so you'll have to modify the boards and the TM1640 driver to increase the brightness to compensate. I find it works a bit better with the 2x CR2032 batteries.
+The power supply is a bit weird. It's a little out of spec (very slightly past the recommended voltage for the Attiny10), the inline diode drops the voltage to something reasonable. This was cheaper than finding a suitable regulator (a Zener would work fine too but I didn't have the right one handy). It will work with only a single CR2032 cell, but it's less bright, so you'll have to modify the boards and the TM1640 driver to increase the brightness to compensate. I find it works a bit better with the 2x CR2032 batteries.
 
 # Actually Making this
 
