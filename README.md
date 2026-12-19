@@ -16,7 +16,7 @@ The power supply is a bit weird. It's a little out of spec (very slightly past t
 
 # Actually Making this
 
-You'll need the board production files to make the boards (there's in their own folder), but I included the full KiCAD files if you want to make changes.
+You'll need the board production files to make the boards (they're in their own folder), but I included the full KiCAD files if you want to make changes.
 
 This project is very cheap to build. The parts cost maybe USD 2, the main cost is the board except at unusual scale. I've included a BOM in the top level directory, although it's just exported from KiCAD.
 
