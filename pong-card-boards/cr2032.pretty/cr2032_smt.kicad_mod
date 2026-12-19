@@ -1,0 +1,121 @@
+(footprint "cr2032_smt"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -0.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "018fb6ce-123e-4bc9-a748-45028d42d7eb")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "cr2032_smt"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "32298729-6703-4e0a-b0c8-4e001ec61c03")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a79be22b-44e0-44cb-94ff-7c27096792a2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9e9acd86-0e34-4284-a665-8fbc574783db")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_rect
+		(start -11 -8)
+		(end 11 8)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "7138f306-2655-4bf2-beef-a13b92e87e67")
+	)
+	(fp_text user "+"
+		(at -15 -3.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "98e6de99-1e35-4d2c-9556-25639871c985")
+		(effects
+			(font
+				(size 2 2)
+				(thickness 0.3)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "-"
+		(at 12.5 -3.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "cc98e02a-7744-4e98-9b5c-84aa1455e63d")
+		(effects
+			(font
+				(size 2 2)
+				(thickness 0.3)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 2.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "c22433dc-2373-4b41-91af-41ce195d2499")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at -13.5 0)
+		(size 5 3.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.08333333333)
+		(uuid "78224ead-bc61-40fa-bc61-1a14b46fd1b8")
+	)
+	(pad "2" smd roundrect
+		(at 13.5 0)
+		(size 5 3.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.08333333333)
+		(uuid "afa6126a-eca1-4c99-97ce-1701270d7c54")
+	)
+	(embedded_fonts no)
+)
