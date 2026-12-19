@@ -8,7 +8,7 @@ In 1 player mode, player 2 always hits the ball. So it's a battle of endurance t
 
 # Weird Hacks & Kludges
 
-The game was written in AVR assembly in a normal text editor, then I ran simulations and made updates until it worked correctly. It probably has a couple of suboptimal bits but works quite well!
+The game was written in AVR assembly in a normal text editor, then I ran simulations and made updates until it worked correctly. It probably has a couple of suboptimal bits but works quite well! I enjoy coding AVR assembly so no part of this was automated. Every line of imperfect code was 100% produced by meat, as a gift from me to you. It should be possible to optimize or change the behavior with AI though, I left a ton of comments in the code, in case that's what you want to do!
 
 It contains a bit-banged TM1640 driver which may be useful to someone out there.
 
@@ -21,3 +21,9 @@ You'll need the board production files to make the boards (there's in their own 
 This project is very cheap to build. The parts cost maybe USD 2, the main cost is the board except at unusual scale. I've included a BOM in the top level directory, although it's just exported from KiCAD.
 
 If you want to make your own version of this for yourself, go ahead! I only ask that you don't claim to have written the code, and share the source code with anyone who wants to learn. Also please send me a photo! I would love to see the results.
+
+# Why?
+
+Here in Asia, people mostly just take photos of business cards rather than hand them out anyway. So why not do something fun? Also I really wanted an excuse to make a game for the Attiny10.
+
+(Actually I made another game too! But I don't feel like sharing it yet.)
