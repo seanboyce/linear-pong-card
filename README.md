@@ -22,6 +22,10 @@ This project is very cheap to build. The parts cost maybe USD 2, the main cost i
 
 If you want to make your own version of this for yourself, go ahead! I only ask that you don't claim to have written the code, and share the source code with anyone who wants to learn. Also please send me a photo! I would love to see the results.
 
+# Image
+
+[A photo of the business card that plays pong](https://raw.githubusercontent.com/seanboyce/linear-pong-card/main/pongcard.jpg)
+
 # Why?
 
 Here in Asia, people mostly just take photos of business cards rather than hand them out anyway. So why not do something fun? Also I really wanted an excuse to make a game for the Attiny10.
